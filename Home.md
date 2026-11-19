@@ -1,7 +1,6 @@
 # CVE4u wiki
 
 This wiki collects the background knowledge needed to understand CVE4u: what a CTF is, what CVEs are, and how public vulnerability data is organized.
-It does not describe CVE4u itself; for that, see the [project README](https://github.com/JJ/CVE4u#readme).
 
 ## Reading order
 
